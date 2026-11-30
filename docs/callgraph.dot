@@ -1,0 +1,195 @@
+digraph callgraph {
+  graph [rankdir=LR, newrank=true, fontname="Helvetica", fontsize=22, labelloc=t, label="University project - static call graph (class level, java-callgraph)", nodesep=0.12, ranksep=2.2, splines=true, concentrate=true];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11];
+  edge [color="#555555", arrowsize=0.7];
+  subgraph cluster_0 {
+    label="controller"; style="rounded,dashed"; color="#999999";
+    "controller.AuditoryController" [label="AuditoryController", fillcolor="#cfe2ff"];
+    "controller.AuditoryTypeController" [label="AuditoryTypeController", fillcolor="#cfe2ff"];
+    "controller.DepartmentController" [label="DepartmentController", fillcolor="#cfe2ff"];
+    "controller.FacultyController" [label="FacultyController", fillcolor="#cfe2ff"];
+    "controller.GroupController" [label="GroupController", fillcolor="#cfe2ff"];
+    "controller.LectureController" [label="LectureController", fillcolor="#cfe2ff"];
+    "controller.StudentController" [label="StudentController", fillcolor="#cfe2ff"];
+    "controller.SubjectController" [label="SubjectController", fillcolor="#cfe2ff"];
+    "controller.TeacherController" [label="TeacherController", fillcolor="#cfe2ff"];
+    "controller.TimetableItemController" [label="TimetableItemController", fillcolor="#cfe2ff"];
+  }
+  subgraph cluster_1 {
+    label="controller.rest"; style="rounded,dashed"; color="#999999";
+    "controller.rest.AuditoryController" [label="AuditoryController", fillcolor="#b6d4fe"];
+    "controller.rest.AuditoryTypeController" [label="AuditoryTypeController", fillcolor="#b6d4fe"];
+    "controller.rest.DepartmentController" [label="DepartmentController", fillcolor="#b6d4fe"];
+    "controller.rest.FacultyController" [label="FacultyController", fillcolor="#b6d4fe"];
+    "controller.rest.GroupController" [label="GroupController", fillcolor="#b6d4fe"];
+    "controller.rest.LectureController" [label="LectureController", fillcolor="#b6d4fe"];
+    "controller.rest.StudentController" [label="StudentController", fillcolor="#b6d4fe"];
+    "controller.rest.SubjectController" [label="SubjectController", fillcolor="#b6d4fe"];
+    "controller.rest.TeacherController" [label="TeacherController", fillcolor="#b6d4fe"];
+    "controller.rest.TimetableItemController" [label="TimetableItemController", fillcolor="#b6d4fe"];
+  }
+  subgraph cluster_2 {
+    label="dao"; style="rounded,dashed"; color="#999999";
+    "dao.AuditoryRepository" [label="AuditoryRepository", fillcolor="#fff3cd"];
+    "dao.AuditoryTypeRepository" [label="AuditoryTypeRepository", fillcolor="#fff3cd"];
+    "dao.DepartmentRepository" [label="DepartmentRepository", fillcolor="#fff3cd"];
+    "dao.FacultyRepository" [label="FacultyRepository", fillcolor="#fff3cd"];
+    "dao.GroupRepository" [label="GroupRepository", fillcolor="#fff3cd"];
+    "dao.LectureRepository" [label="LectureRepository", fillcolor="#fff3cd"];
+    "dao.StudentRepository" [label="StudentRepository", fillcolor="#fff3cd"];
+    "dao.SubjectRepository" [label="SubjectRepository", fillcolor="#fff3cd"];
+    "dao.TeacherRepository" [label="TeacherRepository", fillcolor="#fff3cd"];
+    "dao.TimetableItemRepository" [label="TimetableItemRepository", fillcolor="#fff3cd"];
+  }
+  subgraph cluster_3 {
+    label="service"; style="rounded,dashed"; color="#999999";
+    "service.AuditoryService" [label="AuditoryService", fillcolor="#d1e7dd"];
+    "service.AuditoryTypeService" [label="AuditoryTypeService", fillcolor="#d1e7dd"];
+    "service.DepartmentService" [label="DepartmentService", fillcolor="#d1e7dd"];
+    "service.FacultyService" [label="FacultyService", fillcolor="#d1e7dd"];
+    "service.GroupService" [label="GroupService", fillcolor="#d1e7dd"];
+    "service.LectureService" [label="LectureService", fillcolor="#d1e7dd"];
+    "service.StudentService" [label="StudentService", fillcolor="#d1e7dd"];
+    "service.SubjectService" [label="SubjectService", fillcolor="#d1e7dd"];
+    "service.TeacherService" [label="TeacherService", fillcolor="#d1e7dd"];
+    "service.TimetableItemService" [label="TimetableItemService", fillcolor="#d1e7dd"];
+  }
+  subgraph cluster_4 {
+    label="service.converter"; style="rounded,dashed"; color="#999999";
+    "service.converter.ConverterToDtoService" [label="ConverterToDtoService", fillcolor="#e2f0d9"];
+  }
+  subgraph cluster_5 {
+    label="service.impl"; style="rounded,dashed"; color="#999999";
+    "service.impl.AuditoryServiceImpl" [label="AuditoryServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.AuditoryTypeServiceImpl" [label="AuditoryTypeServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.DepartmentServiceImpl" [label="DepartmentServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.FacultyServiceImpl" [label="FacultyServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.GroupServiceImpl" [label="GroupServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.LectureServiceImpl" [label="LectureServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.StudentServiceImpl" [label="StudentServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.SubjectServiceImpl" [label="SubjectServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.TeacherServiceImpl" [label="TeacherServiceImpl", fillcolor="#a3cfbb"];
+    "service.impl.TimetableItemServiceImpl" [label="TimetableItemServiceImpl", fillcolor="#a3cfbb"];
+  }
+  subgraph cluster_6 {
+    label="validation.validator"; style="rounded,dashed"; color="#999999";
+    "validation.validator.AuditoryAndTimeUniqueValidator" [label="AuditoryAndTimeUniqueValidator", fillcolor="#f8d7da"];
+    "validation.validator.MaxStudentsInGroupLimitValidator" [label="MaxStudentsInGroupLimitValidator", fillcolor="#f8d7da"];
+    "validation.validator.PropertyUniqueValidator" [label="PropertyUniqueValidator", fillcolor="#f8d7da"];
+    "validation.validator.TeacherAndTimeUniqueValidator" [label="TeacherAndTimeUniqueValidator", fillcolor="#f8d7da"];
+  }
+  subgraph cluster_7 {
+    label="validation.validator.property.unique"; style="rounded,dashed"; color="#999999";
+    "validation.validator.property.unique.Command" [label="Command", fillcolor="#f1c0c5"];
+  }
+  subgraph cluster_8 {
+    label="validation.validator.property.unique.impl"; style="rounded,dashed"; color="#999999";
+    "validation.validator.property.unique.impl.AuditoryCommand" [label="AuditoryCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.AuditoryTypeCommand" [label="AuditoryTypeCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.DepartmentCommand" [label="DepartmentCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.FacultyCommand" [label="FacultyCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.GroupCommand" [label="GroupCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.LectureCommand" [label="LectureCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.StudentCommand" [label="StudentCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.SubjectCommand" [label="SubjectCommand", fillcolor="#eaa9b0"];
+    "validation.validator.property.unique.impl.TeacherCommand" [label="TeacherCommand", fillcolor="#eaa9b0"];
+  }
+  { rank=same; "controller.AuditoryController" "controller.AuditoryTypeController" "controller.DepartmentController" "controller.FacultyController" "controller.GroupController" "controller.LectureController" "controller.StudentController" "controller.SubjectController" "controller.TeacherController" "controller.TimetableItemController" "controller.rest.AuditoryController" "controller.rest.AuditoryTypeController" "controller.rest.DepartmentController" "controller.rest.FacultyController" "controller.rest.GroupController" "controller.rest.LectureController" "controller.rest.StudentController" "controller.rest.SubjectController" "controller.rest.TeacherController" "controller.rest.TimetableItemController" }
+  { rank=same; "validation.validator.AuditoryAndTimeUniqueValidator" "validation.validator.MaxStudentsInGroupLimitValidator" "validation.validator.PropertyUniqueValidator" "validation.validator.TeacherAndTimeUniqueValidator" "validation.validator.property.unique.impl.AuditoryCommand" "validation.validator.property.unique.impl.AuditoryTypeCommand" "validation.validator.property.unique.impl.DepartmentCommand" "validation.validator.property.unique.impl.FacultyCommand" "validation.validator.property.unique.impl.GroupCommand" "validation.validator.property.unique.impl.LectureCommand" "validation.validator.property.unique.impl.StudentCommand" "validation.validator.property.unique.impl.SubjectCommand" "validation.validator.property.unique.impl.TeacherCommand" }
+  { rank=same; "service.AuditoryService" "service.AuditoryTypeService" "service.DepartmentService" "service.FacultyService" "service.GroupService" "service.LectureService" "service.StudentService" "service.SubjectService" "service.TeacherService" "service.TimetableItemService" "validation.validator.property.unique.Command" }
+  { rank=same; "service.impl.AuditoryServiceImpl" "service.impl.AuditoryTypeServiceImpl" "service.impl.DepartmentServiceImpl" "service.impl.FacultyServiceImpl" "service.impl.GroupServiceImpl" "service.impl.LectureServiceImpl" "service.impl.StudentServiceImpl" "service.impl.SubjectServiceImpl" "service.impl.TeacherServiceImpl" "service.impl.TimetableItemServiceImpl" }
+  { rank=same; "dao.AuditoryRepository" "dao.AuditoryTypeRepository" "dao.DepartmentRepository" "dao.FacultyRepository" "dao.GroupRepository" "dao.LectureRepository" "dao.StudentRepository" "dao.SubjectRepository" "dao.TeacherRepository" "dao.TimetableItemRepository" "service.converter.ConverterToDtoService" }
+  "controller.AuditoryController" -> "service.AuditoryService";
+  "controller.AuditoryController" -> "service.AuditoryTypeService";
+  "controller.AuditoryTypeController" -> "service.AuditoryTypeService";
+  "controller.DepartmentController" -> "service.DepartmentService";
+  "controller.DepartmentController" -> "service.FacultyService";
+  "controller.FacultyController" -> "service.FacultyService";
+  "controller.GroupController" -> "service.GroupService";
+  "controller.LectureController" -> "service.LectureService";
+  "controller.StudentController" -> "service.GroupService";
+  "controller.StudentController" -> "service.StudentService";
+  "controller.SubjectController" -> "service.SubjectService";
+  "controller.TeacherController" -> "service.DepartmentService";
+  "controller.TeacherController" -> "service.SubjectService";
+  "controller.TeacherController" -> "service.TeacherService";
+  "controller.TimetableItemController" -> "service.AuditoryService";
+  "controller.TimetableItemController" -> "service.GroupService";
+  "controller.TimetableItemController" -> "service.LectureService";
+  "controller.TimetableItemController" -> "service.StudentService";
+  "controller.TimetableItemController" -> "service.SubjectService";
+  "controller.TimetableItemController" -> "service.TeacherService";
+  "controller.TimetableItemController" -> "service.TimetableItemService";
+  "controller.rest.AuditoryController" -> "service.AuditoryService";
+  "controller.rest.AuditoryTypeController" -> "service.AuditoryTypeService";
+  "controller.rest.DepartmentController" -> "service.DepartmentService";
+  "controller.rest.FacultyController" -> "service.FacultyService";
+  "controller.rest.GroupController" -> "service.GroupService";
+  "controller.rest.LectureController" -> "service.LectureService";
+  "controller.rest.StudentController" -> "service.StudentService";
+  "controller.rest.SubjectController" -> "service.SubjectService";
+  "controller.rest.TeacherController" -> "service.TeacherService";
+  "controller.rest.TimetableItemController" -> "service.TimetableItemService";
+  "service.impl.AuditoryServiceImpl" -> "dao.AuditoryRepository";
+  "service.impl.AuditoryServiceImpl" -> "dao.AuditoryTypeRepository";
+  "service.impl.AuditoryServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.AuditoryTypeServiceImpl" -> "dao.AuditoryTypeRepository";
+  "service.impl.AuditoryTypeServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.DepartmentServiceImpl" -> "dao.DepartmentRepository";
+  "service.impl.DepartmentServiceImpl" -> "dao.FacultyRepository";
+  "service.impl.DepartmentServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.FacultyServiceImpl" -> "dao.FacultyRepository";
+  "service.impl.FacultyServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.GroupServiceImpl" -> "dao.GroupRepository";
+  "service.impl.GroupServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.LectureServiceImpl" -> "dao.LectureRepository";
+  "service.impl.LectureServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.StudentServiceImpl" -> "dao.GroupRepository";
+  "service.impl.StudentServiceImpl" -> "dao.StudentRepository";
+  "service.impl.StudentServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.SubjectServiceImpl" -> "dao.SubjectRepository";
+  "service.impl.SubjectServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.TeacherServiceImpl" -> "dao.DepartmentRepository";
+  "service.impl.TeacherServiceImpl" -> "dao.SubjectRepository";
+  "service.impl.TeacherServiceImpl" -> "dao.TeacherRepository";
+  "service.impl.TeacherServiceImpl" -> "service.converter.ConverterToDtoService";
+  "service.impl.TimetableItemServiceImpl" -> "dao.AuditoryRepository";
+  "service.impl.TimetableItemServiceImpl" -> "dao.GroupRepository";
+  "service.impl.TimetableItemServiceImpl" -> "dao.LectureRepository";
+  "service.impl.TimetableItemServiceImpl" -> "dao.SubjectRepository";
+  "service.impl.TimetableItemServiceImpl" -> "dao.TeacherRepository";
+  "service.impl.TimetableItemServiceImpl" -> "dao.TimetableItemRepository";
+  "service.impl.TimetableItemServiceImpl" -> "service.converter.ConverterToDtoService";
+  "validation.validator.AuditoryAndTimeUniqueValidator" -> "service.TimetableItemService";
+  "validation.validator.MaxStudentsInGroupLimitValidator" -> "service.StudentService";
+  "validation.validator.PropertyUniqueValidator" -> "validation.validator.property.unique.Command";
+  "validation.validator.TeacherAndTimeUniqueValidator" -> "service.TimetableItemService";
+  "validation.validator.property.unique.impl.AuditoryCommand" -> "service.AuditoryService";
+  "validation.validator.property.unique.impl.AuditoryTypeCommand" -> "service.AuditoryTypeService";
+  "validation.validator.property.unique.impl.DepartmentCommand" -> "service.DepartmentService";
+  "validation.validator.property.unique.impl.FacultyCommand" -> "service.FacultyService";
+  "validation.validator.property.unique.impl.GroupCommand" -> "service.GroupService";
+  "validation.validator.property.unique.impl.LectureCommand" -> "service.LectureService";
+  "validation.validator.property.unique.impl.StudentCommand" -> "service.StudentService";
+  "validation.validator.property.unique.impl.SubjectCommand" -> "service.SubjectService";
+  "validation.validator.property.unique.impl.TeacherCommand" -> "service.TeacherService";
+  "service.impl.AuditoryServiceImpl" -> "service.AuditoryService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.AuditoryTypeServiceImpl" -> "service.AuditoryTypeService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.DepartmentServiceImpl" -> "service.DepartmentService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.FacultyServiceImpl" -> "service.FacultyService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.GroupServiceImpl" -> "service.GroupService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.LectureServiceImpl" -> "service.LectureService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.StudentServiceImpl" -> "service.StudentService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.SubjectServiceImpl" -> "service.SubjectService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.TeacherServiceImpl" -> "service.TeacherService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "service.impl.TimetableItemServiceImpl" -> "service.TimetableItemService" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.AuditoryCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.AuditoryTypeCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.DepartmentCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.FacultyCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.GroupCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.LectureCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.StudentCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.SubjectCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+  "validation.validator.property.unique.impl.TeacherCommand" -> "validation.validator.property.unique.Command" [style=dashed, color="#2b7bb9", arrowhead=onormal, penwidth=0.8];
+}

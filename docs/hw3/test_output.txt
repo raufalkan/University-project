@@ -1,0 +1,671 @@
+################################################################
+# HW3 test run - 2026-11-30 23:04:41
+# Command: mvn test -Dtest='*PairTest'
+# Java: openjdk version "21.0.7" 2025-04-15 LTS | Apache Maven 3.10.0 (c43a36b8d67be7e0805a411bc0898af1a51f5472)
+################################################################
+[INFO] Scanning for projects...
+[INFO] Loaded 24683 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------< ua.com.foxminded:task-university-java11-api >-------------
+[INFO] Building task-university-java11-api 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to jvnet-nexus-releases (https://maven.java.net/content/repositories/releases/): PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed
+[INFO] 
+[INFO] --- checkstyle:3.3.0:check (validate) @ task-university-java11-api ---
+[INFO] Starting audit...
+Audit done.
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- jacoco:0.8.13:prepare-agent (prepare-agent) @ task-university-java11-api ---
+[INFO] argLine set to "-javaagent:/Users/raufalkan/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/Users/raufalkan/Downloads/University-main 2/target/jacoco.exec"
+[INFO] 
+[INFO] --- properties:1.1.0:read-project-properties (default) @ task-university-java11-api ---
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ task-university-java11-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 47 resources
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ task-university-java11-api ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ task-university-java11-api ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 45 resources
+[INFO] 
+[INFO] --- compiler:3.10.1:testCompile (default-testCompile) @ task-university-java11-api ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:2.22.2:test (default-test) @ task-university-java11-api ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.57 s - in ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.472 s - in ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+23:04:47.616 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@3d2f3dcb}]
+23:04:47.625 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:47.625 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:47.625 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.626 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.642 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Setting default value: false
+23:04:47.642 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Converting 'Boolean' value 'false' to type 'Boolean'
+23:04:47.642 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter -     No conversion required, value is already a Boolean
+23:04:47.645 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Setting default value: 0
+23:04:47.645 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Converting 'Integer' value '0' to type 'Byte'
+23:04:47.646 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter -     Converted to Byte value '0'
+23:04:47.647 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Setting default value:  
+23:04:47.647 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Converting 'Character' value ' ' to type 'Character'
+23:04:47.647 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter -     No conversion required, value is already a Character
+23:04:47.648 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Setting default value: 0
+23:04:47.648 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Converting 'Integer' value '0' to type 'Double'
+23:04:47.648 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter -     Converted to Double value '0.0'
+23:04:47.648 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Setting default value: 0
+23:04:47.648 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Converting 'Integer' value '0' to type 'Float'
+23:04:47.648 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter -     Converted to Float value '0.0'
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Setting default value: 0
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Converting 'Integer' value '0' to type 'Integer'
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter -     No conversion required, value is already a Integer
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Setting default value: 0
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Converting 'Integer' value '0' to type 'Long'
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter -     Converted to Long value '0'
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Setting default value: 0
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Converting 'Integer' value '0' to type 'Short'
+23:04:47.649 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter -     Converted to Short value '0'
+23:04:47.651 [main] DEBUG org.apache.commons.beanutils.converters.BigDecimalConverter - Setting default value: 0.0
+23:04:47.651 [main] DEBUG org.apache.commons.beanutils.converters.BigDecimalConverter - Converting 'BigDecimal' value '0.0' to type 'BigDecimal'
+23:04:47.651 [main] DEBUG org.apache.commons.beanutils.converters.BigDecimalConverter -     No conversion required, value is already a BigDecimal
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.BigIntegerConverter - Setting default value: 0
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.BigIntegerConverter - Converting 'BigInteger' value '0' to type 'BigInteger'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.BigIntegerConverter -     No conversion required, value is already a BigInteger
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Setting default value: false
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Converting 'Boolean' value 'false' to type 'Boolean'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter -     No conversion required, value is already a Boolean
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Setting default value: 0
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Converting 'Integer' value '0' to type 'Byte'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter -     Converted to Byte value '0'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Setting default value:  
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Converting 'Character' value ' ' to type 'Character'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter -     No conversion required, value is already a Character
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Setting default value: 0
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Converting 'Integer' value '0' to type 'Double'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter -     Converted to Double value '0.0'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Setting default value: 0
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Converting 'Integer' value '0' to type 'Float'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter -     Converted to Float value '0.0'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Setting default value: 0
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Converting 'Integer' value '0' to type 'Integer'
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter -     No conversion required, value is already a Integer
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Setting default value: 0
+23:04:47.652 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Converting 'Integer' value '0' to type 'Long'
+23:04:47.653 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter -     Converted to Long value '0'
+23:04:47.653 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Setting default value: 0
+23:04:47.653 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Converting 'Integer' value '0' to type 'Short'
+23:04:47.653 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter -     Converted to Short value '0'
+23:04:47.653 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Setting default value: 
+23:04:47.653 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value '' to type 'String'
+23:04:47.660 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Z@501957bf
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'boolean[]' value '[Z@501957bf' to type 'boolean[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a boolean[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [B@5d1d9d73
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'byte[]' value '[B@5d1d9d73' to type 'byte[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a byte[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [C@b30a50d
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'char[]' value '[C@b30a50d' to type 'char[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a char[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [D@764a3e5d
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'double[]' value '[D@764a3e5d' to type 'double[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a double[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [F@6c742b84
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'float[]' value '[F@6c742b84' to type 'float[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a float[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [I@5db3d57c
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'int[]' value '[I@5db3d57c' to type 'int[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a int[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [J@53a50b0a
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'long[]' value '[J@53a50b0a' to type 'long[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a long[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [S@74ba6ff5
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'short[]' value '[S@74ba6ff5' to type 'short[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a short[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.math.BigDecimal;@395f52ed
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'BigDecimal[]' value '[Ljava.math.BigDecimal;@395f52ed' to type 'BigDecimal[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a BigDecimal[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.math.BigInteger;@102c18e
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'BigInteger[]' value '[Ljava.math.BigInteger;@102c18e' to type 'BigInteger[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a BigInteger[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Boolean;@65eb3597
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Boolean[]' value '[Ljava.lang.Boolean;@65eb3597' to type 'Boolean[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Boolean[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Byte;@2bebd114
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Byte[]' value '[Ljava.lang.Byte;@2bebd114' to type 'Byte[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Byte[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Character;@374c40ba
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Character[]' value '[Ljava.lang.Character;@374c40ba' to type 'Character[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Character[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Double;@6dcab9d9
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Double[]' value '[Ljava.lang.Double;@6dcab9d9' to type 'Double[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Double[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Float;@f882465
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Float[]' value '[Ljava.lang.Float;@f882465' to type 'Float[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Float[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Integer;@4a50c746
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Integer[]' value '[Ljava.lang.Integer;@4a50c746' to type 'Integer[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Integer[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Long;@79ecc507
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Long[]' value '[Ljava.lang.Long;@79ecc507' to type 'Long[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Long[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Short;@22d477c2
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Short[]' value '[Ljava.lang.Short;@22d477c2' to type 'Short[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Short[]
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.String;@41def031
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'String[]' value '[Ljava.lang.String;@41def031' to type 'String[]'
+23:04:47.661 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a String[]
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Class;@38e83838
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Class[]' value '[Ljava.lang.Class;@38e83838' to type 'Class[]'
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Class[]
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.util.Date;@39832280
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Date[]' value '[Ljava.util.Date;@39832280' to type 'Date[]'
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Date[]
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.util.Calendar;@7f0f84d4
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Calendar[]' value '[Ljava.util.Calendar;@7f0f84d4' to type 'Calendar[]'
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Calendar[]
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.io.File;@26e8ff8c
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.io.File[]' value '[Ljava.io.File;@26e8ff8c' to type 'java.io.File[]'
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.io.File[]
+23:04:47.662 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.sql.Date;@590d6c76
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.sql.Date[]' value '[Ljava.sql.Date;@590d6c76' to type 'java.sql.Date[]'
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.sql.Date[]
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.sql.Time;@448c92fc
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.sql.Time[]' value '[Ljava.sql.Time;@448c92fc' to type 'java.sql.Time[]'
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.sql.Time[]
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.sql.Timestamp;@17c0274c
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.sql.Timestamp[]' value '[Ljava.sql.Timestamp;@17c0274c' to type 'java.sql.Timestamp[]'
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.sql.Timestamp[]
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.net.URL;@5a05dd30
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.net.URL[]' value '[Ljava.net.URL;@5a05dd30' to type 'java.net.URL[]'
+23:04:47.663 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.net.URL[]
+23:04:47.694 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'KB-21' to type 'String'
+23:04:47.694 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:47.697 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@16681017}]
+23:04:47.697 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:47.698 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:47.698 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.698 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.698 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'KB-21' to type 'String'
+23:04:47.698 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:47.735 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@54ccb3}]
+23:04:47.736 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:47.736 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:47.736 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.736 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.737 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'KB-99' to type 'String'
+23:04:47.737 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:47.740 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@5520f675}]
+23:04:47.740 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:47.740 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:47.740 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.740 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:47.740 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [firstName]
+23:04:47.747 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'Ann' to type 'String'
+23:04:47.747 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.355 s - in ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.2 s - in ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+23:04:48.152 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@7ef41ca2]
+23:04:48.153 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:48.154 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:48.154 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:48.159 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@14a1769d]
+23:04:48.159 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:48.159 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:48.159 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:48.163 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@4b4927e5]
+23:04:48.163 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:48.163 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:48.164 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:48.195 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@63de4fa]
+23:04:48.196 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:48.196 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:48.196 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:48.219 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@1de7f898]
+23:04:48.219 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:48.219 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:48.219 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:48.224 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@2fba0dac]
+23:04:48.225 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:48.225 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:48.225 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.247 s - in ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s - in ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s - in ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s - in ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+23:04:48.382 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@1b3bec6c]
+23:04:48.383 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:48.383 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:48.383 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:48.399 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:48.399 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:48.399 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'java.time.LocalDate' value '2026-11-30' to type 'String'
+23:04:48.400 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:48.414 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@5cdf221a]
+23:04:48.414 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:48.414 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:48.414 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:48.414 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:48.414 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:48.414 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'java.time.LocalDate' value '2026-11-30' to type 'String'
+23:04:48.414 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '12' to type 'String'
+23:04:48.415 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@113eed88]
+23:04:48.416 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:48.416 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:48.416 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:48.416 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:48.416 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:48.416 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:48.417 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@1552da16]
+23:04:48.417 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:48.417 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:48.417 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:48.418 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:48.418 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:48.418 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'java.time.LocalDate' value '2026-11-30' to type 'String'
+23:04:48.418 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s - in ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 51, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- surefire:2.22.2:test (test) @ task-university-java11-api ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.817 s - in ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.205 s - in ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+23:04:51.225 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@3d2f3dcb}]
+23:04:51.232 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:51.232 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:51.232 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.232 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@1cbc5693] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.247 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Setting default value: false
+23:04:51.248 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Converting 'Boolean' value 'false' to type 'Boolean'
+23:04:51.248 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter -     No conversion required, value is already a Boolean
+23:04:51.250 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Setting default value: 0
+23:04:51.250 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Converting 'Integer' value '0' to type 'Byte'
+23:04:51.250 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter -     Converted to Byte value '0'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Setting default value:  
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Converting 'Character' value ' ' to type 'Character'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter -     No conversion required, value is already a Character
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Setting default value: 0
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Converting 'Integer' value '0' to type 'Double'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter -     Converted to Double value '0.0'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Setting default value: 0
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Converting 'Integer' value '0' to type 'Float'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter -     Converted to Float value '0.0'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Setting default value: 0
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Converting 'Integer' value '0' to type 'Integer'
+23:04:51.251 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter -     No conversion required, value is already a Integer
+23:04:51.252 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Setting default value: 0
+23:04:51.252 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Converting 'Integer' value '0' to type 'Long'
+23:04:51.252 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter -     Converted to Long value '0'
+23:04:51.252 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Setting default value: 0
+23:04:51.252 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Converting 'Integer' value '0' to type 'Short'
+23:04:51.252 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter -     Converted to Short value '0'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BigDecimalConverter - Setting default value: 0.0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BigDecimalConverter - Converting 'BigDecimal' value '0.0' to type 'BigDecimal'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BigDecimalConverter -     No conversion required, value is already a BigDecimal
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BigIntegerConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BigIntegerConverter - Converting 'BigInteger' value '0' to type 'BigInteger'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BigIntegerConverter -     No conversion required, value is already a BigInteger
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Setting default value: false
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter - Converting 'Boolean' value 'false' to type 'Boolean'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.BooleanConverter -     No conversion required, value is already a Boolean
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter - Converting 'Integer' value '0' to type 'Byte'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.ByteConverter -     Converted to Byte value '0'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Setting default value:  
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter - Converting 'Character' value ' ' to type 'Character'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.CharacterConverter -     No conversion required, value is already a Character
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter - Converting 'Integer' value '0' to type 'Double'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.DoubleConverter -     Converted to Double value '0.0'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter - Converting 'Integer' value '0' to type 'Float'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.FloatConverter -     Converted to Float value '0.0'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter - Converting 'Integer' value '0' to type 'Integer'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.IntegerConverter -     No conversion required, value is already a Integer
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter - Converting 'Integer' value '0' to type 'Long'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.LongConverter -     Converted to Long value '0'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Setting default value: 0
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter - Converting 'Integer' value '0' to type 'Short'
+23:04:51.253 [main] DEBUG org.apache.commons.beanutils.converters.ShortConverter -     Converted to Short value '0'
+23:04:51.254 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Setting default value: 
+23:04:51.254 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value '' to type 'String'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Z@501957bf
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'boolean[]' value '[Z@501957bf' to type 'boolean[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a boolean[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [B@5d1d9d73
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'byte[]' value '[B@5d1d9d73' to type 'byte[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a byte[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [C@b30a50d
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'char[]' value '[C@b30a50d' to type 'char[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a char[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [D@764a3e5d
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'double[]' value '[D@764a3e5d' to type 'double[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a double[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [F@6c742b84
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'float[]' value '[F@6c742b84' to type 'float[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a float[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [I@5db3d57c
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'int[]' value '[I@5db3d57c' to type 'int[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a int[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [J@53a50b0a
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'long[]' value '[J@53a50b0a' to type 'long[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a long[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [S@74ba6ff5
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'short[]' value '[S@74ba6ff5' to type 'short[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a short[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.math.BigDecimal;@395f52ed
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'BigDecimal[]' value '[Ljava.math.BigDecimal;@395f52ed' to type 'BigDecimal[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a BigDecimal[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.math.BigInteger;@102c18e
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'BigInteger[]' value '[Ljava.math.BigInteger;@102c18e' to type 'BigInteger[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a BigInteger[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Boolean;@65eb3597
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Boolean[]' value '[Ljava.lang.Boolean;@65eb3597' to type 'Boolean[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Boolean[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Byte;@2bebd114
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Byte[]' value '[Ljava.lang.Byte;@2bebd114' to type 'Byte[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Byte[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Character;@374c40ba
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Character[]' value '[Ljava.lang.Character;@374c40ba' to type 'Character[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Character[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Double;@6dcab9d9
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Double[]' value '[Ljava.lang.Double;@6dcab9d9' to type 'Double[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Double[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Float;@f882465
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Float[]' value '[Ljava.lang.Float;@f882465' to type 'Float[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Float[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Integer;@4a50c746
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Integer[]' value '[Ljava.lang.Integer;@4a50c746' to type 'Integer[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Integer[]
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Long;@79ecc507
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Long[]' value '[Ljava.lang.Long;@79ecc507' to type 'Long[]'
+23:04:51.259 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Long[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Short;@22d477c2
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Short[]' value '[Ljava.lang.Short;@22d477c2' to type 'Short[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Short[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.String;@41def031
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'String[]' value '[Ljava.lang.String;@41def031' to type 'String[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a String[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.lang.Class;@38e83838
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Class[]' value '[Ljava.lang.Class;@38e83838' to type 'Class[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Class[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.util.Date;@39832280
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Date[]' value '[Ljava.util.Date;@39832280' to type 'Date[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Date[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.util.Calendar;@7f0f84d4
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'Calendar[]' value '[Ljava.util.Calendar;@7f0f84d4' to type 'Calendar[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a Calendar[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.io.File;@26e8ff8c
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.io.File[]' value '[Ljava.io.File;@26e8ff8c' to type 'java.io.File[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.io.File[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.sql.Date;@590d6c76
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.sql.Date[]' value '[Ljava.sql.Date;@590d6c76' to type 'java.sql.Date[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.sql.Date[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.sql.Time;@448c92fc
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.sql.Time[]' value '[Ljava.sql.Time;@448c92fc' to type 'java.sql.Time[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.sql.Time[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.sql.Timestamp;@17c0274c
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.sql.Timestamp[]' value '[Ljava.sql.Timestamp;@17c0274c' to type 'java.sql.Timestamp[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.sql.Timestamp[]
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Setting default value: [Ljava.net.URL;@5a05dd30
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter - Converting 'java.net.URL[]' value '[Ljava.net.URL;@5a05dd30' to type 'java.net.URL[]'
+23:04:51.260 [main] DEBUG org.apache.commons.beanutils.converters.ArrayConverter -     No conversion required, value is already a java.net.URL[]
+23:04:51.284 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'KB-21' to type 'String'
+23:04:51.284 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:51.285 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@16681017}]
+23:04:51.285 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:51.285 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:51.286 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.286 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@d8835af] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.286 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'KB-21' to type 'String'
+23:04:51.286 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:51.299 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@54ccb3}]
+23:04:51.299 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:51.299 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:51.299 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.300 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@ad3f70a] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.300 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'KB-99' to type 'String'
+23:04:51.300 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:51.303 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'uniqueValidationCommandMap' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [{ua.com.foxminded.task.domain.dto.GroupDto=ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand@5520f675}]
+23:04:51.303 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [logger]
+23:04:51.303 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [Title must be unique]
+23:04:51.303 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.303 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [title]
+23:04:51.304 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'nameProperty' of type [null] on target object [ua.com.foxminded.task.validation.validator.PropertyUniqueValidator@4eb9ae4d] or target class [class ua.com.foxminded.task.validation.validator.PropertyUniqueValidator] to value [firstName]
+23:04:51.307 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'String' value 'Ann' to type 'String'
+23:04:51.307 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 s - in ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.104 s - in ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+23:04:51.470 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@7ef41ca2]
+23:04:51.470 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:51.470 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:51.470 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@36211bbc] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:51.472 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@14a1769d]
+23:04:51.472 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:51.472 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:51.473 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@71b26880] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:51.475 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@4b4927e5]
+23:04:51.475 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:51.475 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:51.475 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@afee63] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:51.479 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@63de4fa]
+23:04:51.480 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:51.480 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:51.480 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@4c063cb9] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:51.482 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@1de7f898]
+23:04:51.482 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:51.482 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:51.482 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@7b1a30e5] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+23:04:51.484 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'studentService' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [ua.com.foxminded.task.service.impl.StudentServiceImpl@2fba0dac]
+23:04:51.484 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'limit' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [3]
+23:04:51.484 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [Group is full]
+23:04:51.484 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldName' of type [null] on target object [ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator@1152900] or target class [class ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator] to value [groupId]
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s - in ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s - in ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s - in ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+[INFO] Running ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+23:04:51.565 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@1b3bec6c]
+23:04:51.565 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:51.565 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:51.565 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@749baa0c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:51.570 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:51.570 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:51.571 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'java.time.LocalDate' value '2026-11-30' to type 'String'
+23:04:51.571 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:51.584 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@5cdf221a]
+23:04:51.584 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:51.584 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:51.584 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@5da57a64] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:51.584 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:51.584 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:51.584 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'java.time.LocalDate' value '2026-11-30' to type 'String'
+23:04:51.584 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '12' to type 'String'
+23:04:51.586 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@113eed88]
+23:04:51.586 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:51.586 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:51.586 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@7e77678c] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:51.586 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:51.586 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:51.586 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+23:04:51.588 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'timetableItemService' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [ua.com.foxminded.task.service.impl.TimetableItemServiceImpl@1552da16]
+23:04:51.588 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'logger' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [logger]
+23:04:51.588 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'message' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [Auditory is busy]
+23:04:51.588 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'fieldError' of type [null] on target object [ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator@106cd9c8] or target class [class ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator] to value [auditoryId]
+23:04:51.588 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '3' to type 'String'
+23:04:51.588 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '4' to type 'String'
+23:04:51.588 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'java.time.LocalDate' value '2026-11-30' to type 'String'
+23:04:51.588 [main] DEBUG org.apache.commons.beanutils.converters.StringConverter - Converting 'Integer' value '0' to type 'String'
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s - in ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 51, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.13:report (report) @ task-university-java11-api ---
+[INFO] Loading execution data file /Users/raufalkan/Downloads/University-main 2/target/jacoco.exec
+[INFO] Analyzed bundle 'task-university-java11-api' with 91 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.970 s
+[INFO] Finished at: 2026-11-30T23:04:52+03:00
+[INFO] ------------------------------------------------------------------------
+
+################################################################
+# Surefire report summary (target/surefire-reports/*.txt, HW3 classes)
+################################################################
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s - in ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.104 s - in ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s - in ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s - in ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 s - in ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.817 s - in ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s - in ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.205 s - in ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+-------------------------------------------------------------------------------
+Test set: ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+
+# Totals from surefire XML reports:
+name="ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest" tests="9" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest" tests="4" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest" tests="8" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest" tests="6" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest" tests="4" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest" tests="4" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest" tests="4" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest" tests="8" errors="0" skipped="0" failures="0" 
+name="ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest" tests="4" errors="0" skipped="0" failures="0" 
+
+################################################################
+# Full project regression: mvn test (all unit tests incl. HW3, default surefire config)
+################################################################
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.701 s - in ua.com.foxminded.task.controller.AuditoryTypeControllerTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.815 s - in ua.com.foxminded.task.controller.GroupControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.688 s - in ua.com.foxminded.task.controller.DepartmentControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.677 s - in ua.com.foxminded.task.controller.FacultyControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.699 s - in ua.com.foxminded.task.controller.AuditoryControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.723 s - in ua.com.foxminded.task.controller.SubjectControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.902 s - in ua.com.foxminded.task.controller.LectureControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.772 s - in ua.com.foxminded.task.controller.StudentControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.807 s - in ua.com.foxminded.task.controller.TeacherControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.781 s - in ua.com.foxminded.task.controller.TimetableItemControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.274 s - in ua.com.foxminded.task.controller.rest.StudentRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.255 s - in ua.com.foxminded.task.controller.rest.FacultyRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.256 s - in ua.com.foxminded.task.controller.rest.LectureRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.251 s - in ua.com.foxminded.task.controller.rest.DepartmentRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.359 s - in ua.com.foxminded.task.controller.rest.AuditoryRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.331 s - in ua.com.foxminded.task.controller.rest.SubjectRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.28 s - in ua.com.foxminded.task.controller.rest.GroupRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.278 s - in ua.com.foxminded.task.controller.rest.AuditoryTypeRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.405 s - in ua.com.foxminded.task.controller.rest.TimetableItemRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.333 s - in ua.com.foxminded.task.controller.rest.TeacherRestControllerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.homework.hw3.integration.P6GroupCommandGroupServicePairTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.hw3.integration.P8TimetableServiceConverterPairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.118 s - in ua.com.foxminded.task.homework.hw3.integration.P5PropertyUniqueValidatorGroupCommandPairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.hw3.integration.P2StudentControllerGroupServicePairTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.03 s - in ua.com.foxminded.task.homework.hw3.integration.P4MaxStudentsValidatorStudentServicePairTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in ua.com.foxminded.task.homework.hw3.integration.P3StudentRestControllerStudentServicePairTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s - in ua.com.foxminded.task.homework.hw3.integration.P1StudentControllerStudentServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.hw3.integration.P9GroupRestControllerGroupServicePairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.04 s - in ua.com.foxminded.task.homework.hw3.integration.P7AuditoryTimeValidatorTimetableServicePairTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in ua.com.foxminded.task.homework.umut.TimetableConverterDecisionTableTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in ua.com.foxminded.task.homework.umut.StudentModelTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.umut.TimetableItemModelTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s - in ua.com.foxminded.task.homework.umut.TimetableConverterBasisPathTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.homework.umut.TimetableConverterTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.umut.GroupModelTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.umut.TeacherModelTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s - in ua.com.foxminded.task.homework.umut.PersonConverterTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.rauf.mutants.GroupCreateMutantKillTest
+[WARNING] Tests run: 4, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.027 s - in ua.com.foxminded.task.homework.rauf.MaxStudentsInGroupLimitBasisPathTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.homework.rauf.DataIntegrityWrappingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s - in ua.com.foxminded.task.homework.rauf.AuditoryAndTimeUniqueBasisPathTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.rauf.AuditoryTypeServiceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.homework.rauf.FacultyServiceWriteTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.rauf.GroupServiceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.rauf.FacultyServiceReadTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.homework.rauf.LectureServiceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s - in ua.com.foxminded.task.homework.rauf.MaxStudentsInGroupLimitDecisionTableTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.homework.rauf.UpdateNotFoundTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.DepartmentServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.AuditoryTypeServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.LectureServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.service.impl.AuditoryServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.FacultyServiceImplTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.StudentServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s - in ua.com.foxminded.task.service.impl.SubjectServiceImplTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.TimetableItemServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.service.impl.GroupServiceImplTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.impl.TeacherServiceImplTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.service.converter.ConverterToDtoServiceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s - in ua.com.foxminded.task.domain.TeacherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s - in ua.com.foxminded.task.domain.TimetableItemTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 s - in ua.com.foxminded.task.AplicationContextTest
+[WARNING] Tests run: 453, Failures: 0, Errors: 0, Skipped: 1
+[INFO] BUILD SUCCESS
+[INFO] Total time:  17.188 s
