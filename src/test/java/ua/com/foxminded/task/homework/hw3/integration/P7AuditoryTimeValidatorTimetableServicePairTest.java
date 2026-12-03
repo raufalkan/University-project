@@ -27,6 +27,8 @@ import org.mockito.Answers;
 import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.mockito.junit.jupiter.MockitoSettings;
+import org.mockito.quality.Strictness;
 import org.slf4j.Logger;
 import org.springframework.test.util.ReflectionTestUtils;
 
@@ -41,7 +43,10 @@ import ua.com.foxminded.task.service.impl.TimetableItemServiceImpl;
 import ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator;
 
 @ExtendWith(MockitoExtension.class)
+@MockitoSettings(strictness = Strictness.LENIENT)
 public class P7AuditoryTimeValidatorTimetableServicePairTest {
+
+    private static final int FREE_LECTURE = 5;
 
     @Mock
     private Logger logger;
@@ -71,25 +76,27 @@ public class P7AuditoryTimeValidatorTimetableServicePairTest {
         ReflectionTestUtils.setField(validator, "logger", logger);
         ReflectionTestUtils.setField(validator, "message", "Auditory is busy");
         ReflectionTestUtils.setField(validator, "fieldError", "auditoryId");
+
+        when(timetableItemRepository.findByAuditoryIdAndLectureIdAndDate(3, FREE_LECTURE, DATE)).thenReturn(null);
+        when(timetableItemRepository.findByAuditoryIdAndLectureIdAndDate(3, 4, DATE)).thenReturn(timetableItem(12));
     }
 
     @Test
     @DisplayName("C18 a free auditory/lecture/date slot is valid; the service receives the parsed values")
     void c18FreeSlotIsValid() {
-        when(timetableItemRepository.findByAuditoryIdAndLectureIdAndDate(3, 4, DATE)).thenReturn(null);
+        TimetableItemDto dto = timetableItemDto(0);
+        dto.setLectureId(FREE_LECTURE);
 
-        assertTrue(validator.isValid(timetableItemDto(0), context));
+        assertTrue(validator.isValid(dto, context));
 
         ArgumentCaptor<LocalDate> dateCaptor = ArgumentCaptor.forClass(LocalDate.class);
-        verify(timetableItemRepository).findByAuditoryIdAndLectureIdAndDate(eq(3), eq(4), dateCaptor.capture());
+        verify(timetableItemRepository).findByAuditoryIdAndLectureIdAndDate(eq(3), eq(FREE_LECTURE), dateCaptor.capture());
         assertEquals(DATE, dateCaptor.getValue());
     }
 
     @Test
     @DisplayName("C18 the slot occupied by the same item (editing itself) is valid")
     void c18SameItemIsValid() {
-        when(timetableItemRepository.findByAuditoryIdAndLectureIdAndDate(3, 4, DATE)).thenReturn(timetableItem(12));
-
         assertTrue(validator.isValid(timetableItemDto(12), context));
         verify(context, never()).disableDefaultConstraintViolation();
     }
@@ -97,8 +104,6 @@ public class P7AuditoryTimeValidatorTimetableServicePairTest {
     @Test
     @DisplayName("C19 a slot taken by another item is rejected with a violation on 'auditoryId'")
     void c19BusySlotIsInvalid() {
-        when(timetableItemRepository.findByAuditoryIdAndLectureIdAndDate(3, 4, DATE)).thenReturn(timetableItem(12));
-
         boolean result = validator.isValid(timetableItemDto(0), context);
 
         assertAll(

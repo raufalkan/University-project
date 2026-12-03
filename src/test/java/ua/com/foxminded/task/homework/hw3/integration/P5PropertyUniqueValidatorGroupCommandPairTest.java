@@ -23,6 +23,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Answers;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.mockito.junit.jupiter.MockitoSettings;
+import org.mockito.quality.Strictness;
 import org.slf4j.Logger;
 import org.springframework.test.util.ReflectionTestUtils;
 
@@ -33,6 +35,7 @@ import ua.com.foxminded.task.validation.validator.property.unique.Command;
 import ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand;
 
 @ExtendWith(MockitoExtension.class)
+@MockitoSettings(strictness = Strictness.LENIENT)
 public class P5PropertyUniqueValidatorGroupCommandPairTest {
 
     @Mock
@@ -54,13 +57,14 @@ public class P5PropertyUniqueValidatorGroupCommandPairTest {
         ReflectionTestUtils.setField(validator, "message", "Title must be unique");
         ReflectionTestUtils.setField(validator, "fieldError", "title");
         ReflectionTestUtils.setField(validator, "nameProperty", "title");
+
+        when(groupService.findByTitle("KB-99")).thenReturn(null);
+        when(groupService.findByTitle("KB-21")).thenReturn(group(3, "KB-21", 2021));
     }
 
     @Test
     @DisplayName("C14 a title that does not exist yet is valid")
     void c14NewTitleIsValid() {
-        when(groupService.findByTitle("KB-99")).thenReturn(null);
-
         assertTrue(validator.isValid(groupDto(0, "KB-99", 2026), context));
         verify(groupService, times(1)).findByTitle("KB-99");
     }
@@ -68,8 +72,6 @@ public class P5PropertyUniqueValidatorGroupCommandPairTest {
     @Test
     @DisplayName("C14 keeping the same title while editing the same group is valid")
     void c14SameGroupSameTitleIsValid() {
-        when(groupService.findByTitle("KB-21")).thenReturn(group(3, "KB-21", 2021));
-
         assertTrue(validator.isValid(groupDto(3, "KB-21", 2021), context));
         verify(context, never()).disableDefaultConstraintViolation();
     }
@@ -77,8 +79,6 @@ public class P5PropertyUniqueValidatorGroupCommandPairTest {
     @Test
     @DisplayName("C15 a title owned by another group is rejected with a violation on 'title'")
     void c15DuplicateTitleIsInvalid() {
-        when(groupService.findByTitle("KB-21")).thenReturn(group(3, "KB-21", 2021));
-
         assertFalse(validator.isValid(groupDto(0, "KB-21", 2026), context));
         verify(context).disableDefaultConstraintViolation();
         verify(context.buildConstraintViolationWithTemplate("Title must be unique")).addPropertyNode("title");

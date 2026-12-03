@@ -23,6 +23,8 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.mockito.junit.jupiter.MockitoSettings;
+import org.mockito.quality.Strictness;
 import org.slf4j.Logger;
 import org.springframework.ui.ExtendedModelMap;
 import org.springframework.validation.BindingResult;
@@ -35,6 +37,7 @@ import ua.com.foxminded.task.service.StudentService;
 import ua.com.foxminded.task.service.impl.GroupServiceImpl;
 
 @ExtendWith(MockitoExtension.class)
+@MockitoSettings(strictness = Strictness.LENIENT)
 public class P2StudentControllerGroupServicePairTest {
 
     @Mock
@@ -44,7 +47,9 @@ public class P2StudentControllerGroupServicePairTest {
     @Mock
     private GroupRepository groupRepository;
     @Mock
-    private BindingResult bindingResult;
+    private BindingResult validBindingResult;
+    @Mock
+    private BindingResult invalidBindingResult;
 
     private StudentController controller;
     private ExtendedModelMap model;
@@ -54,13 +59,17 @@ public class P2StudentControllerGroupServicePairTest {
         GroupServiceImpl groupService = new GroupServiceImpl(logger, groupRepository);
         controller = new StudentController(logger, studentService, groupService);
         model = new ExtendedModelMap();
+
+        when(validBindingResult.hasErrors()).thenReturn(false);
+        when(invalidBindingResult.hasErrors()).thenReturn(true);
+        when(groupRepository.findAll()).thenReturn(Arrays.asList(group(1, "KB-21", 2021), group(2, "KB-22", 2022)));
+        when(studentService.findByIdDto(9)).thenThrow(new EntityNotFoundException());
+        when(studentService.create(any(StudentDto.class))).thenReturn(studentDto(3, "Ann", "Lee", 1));
     }
 
     @Test
     @DisplayName("C05 editGet() without id loads the group list from the real GroupService")
     void c05EditGetNewStudentLoadsGroups() {
-        when(groupRepository.findAll()).thenReturn(Arrays.asList(group(1, "KB-21", 2021), group(2, "KB-22", 2022)));
-
         String view = controller.editGet(null, model);
 
         @SuppressWarnings("unchecked")
@@ -76,29 +85,23 @@ public class P2StudentControllerGroupServicePairTest {
     @Test
     @DisplayName("C05 editGet() still loads groups when the student lookup fails")
     void c05EditGetStudentNotFoundStillLoadsGroups() {
-        when(studentService.findByIdDto(9)).thenThrow(new EntityNotFoundException());
-        when(groupRepository.findAll()).thenReturn(Arrays.asList(group(1, "KB-21", 2021)));
-
         controller.editGet("9", model);
 
         assertAll(
                 () -> assertEquals("Problem with finding group", model.getAttribute("errorMessage")),
-                () -> assertEquals(1, ((List<?>) model.getAttribute("groups")).size()));
+                () -> assertEquals(2, ((List<?>) model.getAttribute("groups")).size()));
         verify(groupRepository, times(1)).findAll();
     }
 
     @Test
     @DisplayName("C06 editPost() with binding errors reloads groups and never calls StudentService")
     void c06EditPostBindingErrorsReloadGroups() {
-        when(bindingResult.hasErrors()).thenReturn(true);
-        when(groupRepository.findAll()).thenReturn(Arrays.asList(group(1, "KB-21", 2021)));
-
-        String view = controller.editPost(studentDto(0, "", "", 1), bindingResult, model);
+        String view = controller.editPost(studentDto(0, "", "", 1), invalidBindingResult, model);
 
         assertAll(
                 () -> assertEquals("student/student_edit", view),
                 () -> assertEquals("You enter incorrect data!", model.getAttribute("errorMessage")),
-                () -> assertEquals(1, ((List<?>) model.getAttribute("groups")).size()));
+                () -> assertEquals(2, ((List<?>) model.getAttribute("groups")).size()));
         verify(studentService, never()).create(any(StudentDto.class));
         verify(studentService, never()).update(any(StudentDto.class));
     }
@@ -106,11 +109,7 @@ public class P2StudentControllerGroupServicePairTest {
     @Test
     @DisplayName("C06 editPost() with valid data does not touch GroupService")
     void c06EditPostValidDataSkipsGroups() {
-        StudentDto input = studentDto(0, "Ann", "Lee", 1);
-        when(bindingResult.hasErrors()).thenReturn(false);
-        when(studentService.create(input)).thenReturn(studentDto(3, "Ann", "Lee", 1));
-
-        controller.editPost(input, bindingResult, model);
+        controller.editPost(studentDto(0, "Ann", "Lee", 1), validBindingResult, model);
 
         assertNull(model.getAttribute("groups"));
         verify(groupRepository, never()).findAll();
