@@ -35,7 +35,7 @@ import ua.com.foxminded.task.service.StudentService;
 import ua.com.foxminded.task.service.impl.GroupServiceImpl;
 
 @ExtendWith(MockitoExtension.class)
-class P2StudentControllerGroupServicePairTest {
+public class P2StudentControllerGroupServicePairTest {
 
     @Mock
     private Logger logger;

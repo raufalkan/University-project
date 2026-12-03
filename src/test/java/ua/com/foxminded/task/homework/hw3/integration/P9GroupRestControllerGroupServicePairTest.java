@@ -34,7 +34,7 @@ import ua.com.foxminded.task.domain.dto.GroupDto;
 import ua.com.foxminded.task.service.impl.GroupServiceImpl;
 
 @ExtendWith(MockitoExtension.class)
-class P9GroupRestControllerGroupServicePairTest {
+public class P9GroupRestControllerGroupServicePairTest {
 
     @Mock
     private Logger logger;

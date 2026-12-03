@@ -33,7 +33,7 @@ import ua.com.foxminded.task.validation.validator.property.unique.Command;
 import ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand;
 
 @ExtendWith(MockitoExtension.class)
-class P5PropertyUniqueValidatorGroupCommandPairTest {
+public class P5PropertyUniqueValidatorGroupCommandPairTest {
 
     @Mock
     private Logger logger;

@@ -40,7 +40,7 @@ import ua.com.foxminded.task.domain.dto.StudentDto;
 import ua.com.foxminded.task.service.impl.StudentServiceImpl;
 
 @ExtendWith(MockitoExtension.class)
-class P3StudentRestControllerStudentServicePairTest {
+public class P3StudentRestControllerStudentServicePairTest {
 
     @Mock
     private Logger logger;

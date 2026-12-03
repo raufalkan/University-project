@@ -41,7 +41,7 @@ import ua.com.foxminded.task.service.impl.TimetableItemServiceImpl;
 import ua.com.foxminded.task.validation.validator.AuditoryAndTimeUniqueValidator;
 
 @ExtendWith(MockitoExtension.class)
-class P7AuditoryTimeValidatorTimetableServicePairTest {
+public class P7AuditoryTimeValidatorTimetableServicePairTest {
 
     @Mock
     private Logger logger;

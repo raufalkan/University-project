@@ -47,7 +47,7 @@ import ua.com.foxminded.task.domain.dto.TimetableItemDto;
 import ua.com.foxminded.task.service.impl.TimetableItemServiceImpl;
 
 @ExtendWith(MockitoExtension.class)
-class P8TimetableServiceConverterPairTest {
+public class P8TimetableServiceConverterPairTest {
 
     @Mock
     private Logger logger;

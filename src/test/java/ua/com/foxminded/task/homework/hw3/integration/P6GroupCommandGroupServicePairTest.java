@@ -21,7 +21,7 @@ import ua.com.foxminded.task.service.impl.GroupServiceImpl;
 import ua.com.foxminded.task.validation.validator.property.unique.impl.GroupCommand;
 
 @ExtendWith(MockitoExtension.class)
-class P6GroupCommandGroupServicePairTest {
+public class P6GroupCommandGroupServicePairTest {
 
     @Mock
     private Logger logger;

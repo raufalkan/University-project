@@ -27,7 +27,7 @@ import ua.com.foxminded.task.service.impl.StudentServiceImpl;
 import ua.com.foxminded.task.validation.validator.MaxStudentsInGroupLimitValidator;
 
 @ExtendWith(MockitoExtension.class)
-class P4MaxStudentsValidatorStudentServicePairTest {
+public class P4MaxStudentsValidatorStudentServicePairTest {
 
     private static final int LIMIT = 3;
 
